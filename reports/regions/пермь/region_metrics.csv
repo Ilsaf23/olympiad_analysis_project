@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Пермь,757,5.376486129458389,5.0,11.531043593130779,73.55535473626622,33.68560105680317,1.511228533685601,0.21003963011889035,17.8335535006605,0.7863695937090431,2.490170380078637,10,48

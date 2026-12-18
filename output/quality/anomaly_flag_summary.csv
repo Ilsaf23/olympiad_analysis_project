@@ -1,0 +1,12 @@
+﻿flag,count,category
+flag_too_fast_duration,72,hard_exclusion
+flag_too_fast_task_time,72,hard_exclusion
+flag_invalid_duration,0,hard_exclusion
+flag_test_id,0,hard_exclusion
+flag_negative_task_time,0,hard_exclusion
+flag_zero_score_with_answers,201,manual_review
+flag_many_attempts,0,manual_review
+flag_many_disconnects,0,manual_review
+flag_invalid_device,0,manual_review
+flag_score_mismatch,0,manual_review
+flag_long_session,0,manual_review

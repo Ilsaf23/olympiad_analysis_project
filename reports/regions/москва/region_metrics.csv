@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Москва,824,5.655339805825243,6.0,11.479368932038835,73.70899100225556,37.01456310679612,1.4987864077669903,0.19781553398058252,18.810679611650485,0.7228915662650602,2.4096385542168677,22,26

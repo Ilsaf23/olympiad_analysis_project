@@ -1,0 +1,13 @@
+{
+  "clean_rows": 7928,
+  "unique_student_ids": 7928,
+  "remaining_duplicate_student_ids": 0,
+  "regions": 10,
+  "grades_in_expected_range": true,
+  "score_in_expected_range": true,
+  "score_mismatches": 0,
+  "sessions_below_60_sec": 0,
+  "sessions_avg_task_under_5_sec": 0,
+  "all_regions_have_report": true,
+  "combined_regions_pdf_exists": true
+}

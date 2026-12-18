@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Санкт-Петербург,796,5.581658291457287,6.0,11.575376884422111,73.01876268971118,36.68341708542713,1.479899497487437,0.1984924623115578,18.090452261306535,0.6242197253433208,1.9975031210986267,40,11

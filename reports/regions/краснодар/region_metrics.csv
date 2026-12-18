@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Краснодар,801,5.430711610486892,5.0,11.518102372034956,73.41011172902559,38.45193508114856,1.484394506866417,0.19850187265917604,17.852684144818976,0.620347394540943,2.977667493796526,16,53

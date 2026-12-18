@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Казань,811,5.484586929716399,5.0,11.4845869297164,73.54070981080845,36.37484586929716,1.4969173859432798,0.16892725030826142,15.536374845869297,1.2180267965895248,2.8014616321559074,34,5

@@ -1,0 +1,11 @@
+﻿student_id,region,grade,duration_sec,avg_time_per_task,total_score_num,exclusion_reasons
+S202329,Новосибирск,5,18.0,1.5,1,too_fast_duration; too_fast_task_time
+S201152,Новосибирск,5,19.0,1.5833333333333333,5,too_fast_duration; too_fast_task_time
+S202678,Пермь,5,19.0,1.5833333333333333,3,too_fast_duration; too_fast_task_time
+S200482,Казань,6,20.0,1.6666666666666667,3,too_fast_duration; too_fast_task_time
+S200646,Краснодар,11,20.0,1.6666666666666667,2,too_fast_duration; too_fast_task_time
+S201441,Воронеж,5,20.0,1.6666666666666667,4,too_fast_duration; too_fast_task_time
+S201586,Казань,7,20.0,1.6666666666666667,4,too_fast_duration; too_fast_task_time
+S200729,Воронеж,9,21.0,1.75,4,too_fast_duration; too_fast_task_time
+S200970,Уфа,7,21.0,1.75,2,too_fast_duration; too_fast_task_time
+S201104,Ростов-на-Дону,8,21.0,1.75,1,too_fast_duration; too_fast_task_time

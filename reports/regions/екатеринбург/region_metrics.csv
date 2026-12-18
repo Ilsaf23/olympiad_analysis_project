@@ -1,0 +1,2 @@
+﻿region,participants,mean_score,median_score,mean_tasks_completed,avg_time_per_task_sec,mobile_share_pct,attempts_mean,disconnects_mean,disconnect_share_pct,excluded_sessions_pct_before_filter,manual_review_flag_pct,best_school_by_count,best_school_by_score
+Екатеринбург,745,5.620134228187919,6.0,11.536912751677852,73.46575757575758,33.691275167785236,1.5006711409395974,0.19731543624161074,17.85234899328859,0.7989347536617843,2.5299600532623168,44,22
