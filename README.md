@@ -15,7 +15,7 @@
 ## Запуск
 
 1. Распакуйте весь архив, не меняя структуру папок.
-2. Откройте терминал в папке `olympiad_project_complete`.
+2. Откройте терминал в папке `olympiad_analysis_project`.
 3. Запустите `jupyter lab` или `jupyter notebook`.
 4. Откройте `notebooks/olympiad_analysis.ipynb`.
 5. Выберите `Kernel → Restart & Run All`.
